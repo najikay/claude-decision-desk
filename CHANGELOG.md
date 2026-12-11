@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.1.1 — 2026-12-11
+
+- Removed `assets/icon.png`, an unused copy of the plugin icon (the directory listing reads `.claude-plugin/icon.png`).
+
 ## 0.1.0 — 2026-10-14
 - First release: decide-frame, decide-compare, decide-gonogo, decide-premortem, decide-review.
 - One rule in every skill, word for word: no fact about your options is invented, the weights are yours to change, and what would flip the answer is always named.
